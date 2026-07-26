@@ -1,0 +1,6 @@
+{
+  "name": "Chinese_sd",
+  "description": "Барномаи муосир барои омӯзиши 150 калимаи забони чинӣ (HSK 2) бо забони тоҷикӣ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
